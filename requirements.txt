@@ -1,0 +1,16 @@
+pandas
+numpy
+scikit-learn
+lightgbm
+shap
+sympy
+matplotlib
+plotly
+networkx
+fastapi
+uvicorn
+sqlalchemy
+joblib
+python-multipart
+pydantic
+pydantic-settings
